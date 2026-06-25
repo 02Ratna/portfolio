@@ -1,0 +1,415 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0b0b0b;
+    color:white;
+    overflow-x:hidden;
+    position:relative;
+}
+
+/* NAVBAR */
+
+header{
+    padding-top:55px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:22px;
+    margin-left:180px;
+}
+
+.nav-link{
+    text-decoration:none;
+    color:white;
+    padding:12px 28px;
+    border-radius:30px;
+    border:2px solid #c9d65a;
+
+    font-weight:600;
+
+    transition:.3s ease;
+
+    box-shadow:
+    0 0 10px rgba(229, 255, 58, 0.3);
+}
+
+.active{
+    background:#c9d65a;
+    color:#111;
+
+    box-shadow:
+    0 0 16px rgba(216,225,58,.3),
+    0 0 28px rgba(216,225,58,.3);
+}
+
+.nav-link:hover{
+    background:#c9d65a;
+    color:#111;
+
+    box-shadow:
+    0 0 16px rgba(216,225,58,.3),
+    0 0 28px rgba(216,225,58,.3);
+}
+
+/* HERO */
+
+.hero{
+    width:92%;
+    margin:auto;
+
+    min-height:85vh;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* LEFT */
+
+.left{
+    width:58%;
+}
+
+.left h3{
+    font-size:24px;
+    font-weight:600;
+    margin-bottom:12px;
+}
+
+.hello-star{
+    color:#d8e15f;
+    margin-left:6px;
+
+    text-shadow:
+    0 0 8px rgba(216,225,58,.5);
+}
+
+.left h1{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    flex-wrap:nowrap;
+
+    margin-bottom:18px;
+}
+
+.im{
+    font-size:32px;
+    color:white;
+    font-weight:700;
+}
+
+.name{
+    font-size:56px;
+    color:#dfe98d;
+    font-weight:700;
+
+    white-space:nowrap;
+
+    text-shadow:
+    0 0 6px rgba(216,255,58,.2),
+    0 0 14px rgba(216, 255, 58, 0.2);
+}
+
+/* AI TITLE */
+
+.left h2{
+    font-size:28px;
+    line-height:1.45;
+
+    letter-spacing:1px;
+
+    color:#d8e15fe6;
+
+    margin-bottom:22px;
+
+    text-shadow:
+    0 0 8px rgba(216,225,95,.2);
+}
+
+.left p{
+    font-size:20px;
+    line-height:1.7;
+    max-width:520px;
+    margin-bottom:35px;
+}
+
+/* DOWNLOAD BUTTON */
+
+.cv-btn{
+
+    width:300px;
+    height:80px;
+    position:relative;
+
+    border:none;
+    border-radius:50px;
+
+    background:#c9d65a;
+    cursor:pointer;
+
+    background:#c9d65a;
+    color:#111;
+
+    border:none;
+    border-radius:50px;
+
+    font-size:20px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    position:relative;
+
+    box-shadow:
+    0 0 16px rgba(216,225,95,.4);
+
+    transition:.3s;
+}
+
+.btn-text{
+    position:absolute;
+    left:calc(50% - 25px);
+    top:50%;
+
+    transform:translate(-50%, -50%);
+
+    font-size:20px;
+    font-weight:600;
+    color:#111;
+}
+
+.cv-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 22px rgba(216,225,95,.5);
+}
+
+.download-circle{
+
+   position:absolute;
+    right:0;
+    top:0;
+
+    width:80px;
+    height:80px;
+
+    background:white;
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:24px;
+}
+
+/* SOCIAL */
+
+.social{
+    margin-top:45px;
+}
+
+.social-heading{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-bottom:18px;
+}
+
+.social-heading h4{
+    color:#d8e15f;
+    font-size:26px;
+    margin-bottom:0;
+}
+
+.curve-arrow{
+
+    font-size:28px;
+
+    color:#d8e15f;
+
+    text-shadow:
+    0 0 6px rgba(216,225,95,.3);
+}
+
+.social-icons{
+    display:flex;
+    gap:16px;
+}
+
+.social-icons a{
+
+    width:58px;
+    height:58px;
+
+    background:white;
+
+    border-radius:50%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-decoration:none;
+
+    border:2px solid #d8e15f;
+
+    box-shadow:
+    0 0 10px rgba(216,225,95,.3);
+
+    transition:.3s;
+}
+
+.social-icons a:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 0 18px rgba(216,225,95,.3);
+}
+
+.social-icons i{
+    font-size:24px;
+}
+
+.social-icons img{
+    width:28px;
+    height:28px;
+    object-fit:contain;
+}
+
+/* ICON COLORS */
+
+.fa-facebook-f{
+    color:#1877F2;
+}
+
+.fa-envelope{
+    color:#EA4335;
+}
+
+.fa-github{
+    color:#111;
+}
+
+.fa-youtube{
+    color:#FF0000;
+}
+
+.fa-linkedin-in{
+    color:#0A66C2;
+}
+
+/* RIGHT IMAGE */
+
+.right{
+    position:relative;
+}
+
+.image-box{
+
+    width:420px;
+    height:420px;
+
+    border-radius:50%;
+    overflow:hidden;
+
+    border:6px solid white;
+
+    box-shadow:
+    0 0 18px rgba(228,255,58,.4),
+    0 0 35px rgba(228,255,58,.2);
+}
+
+.image-box img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+/* IMAGE STAR */
+
+.image-star{
+
+    position:absolute;
+
+    bottom:-35px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    color:#d8e15f;
+
+    font-size:20px;
+
+    text-shadow:
+    0 0 8px rgba(216,225,95,.5);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1200px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding-top:30px;
+    }
+
+    .left{
+        width:100%;
+    }
+
+    .left h1{
+        justify-content:center;
+        flex-wrap:wrap;
+    }
+
+    .name{
+        font-size:42px;
+    }
+
+    .im{
+        font-size:28px;
+    }
+
+    .left h2{
+        font-size:24px;
+    }
+
+    nav{
+        margin-left:0;
+        flex-wrap:wrap;
+    }
+
+    .social-heading{
+        justify-content:center;
+    }
+
+    .social-icons{
+        justify-content:center;
+    }
+
+    .image-box{
+        width:320px;
+        height:320px;
+        margin-top:40px;
+    }
+
+    .image-star{
+        bottom:-25px;
+    }
+}
