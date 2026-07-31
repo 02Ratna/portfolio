@@ -15,14 +15,16 @@ body{
 /* NAVBAR */
 
 header{
-    padding-top:55px;
+    padding-top:5px ;
 }
 
 nav{
     display:flex;
-    justify-content:center;
+    justify-content:flex-end;
+    align-items: center;
     gap:22px;
     margin-left:180px;
+    padding-right: 60px;
 }
 
 .nav-link{
@@ -34,7 +36,7 @@ nav{
 
     font-weight:600;
 
-    transition:.3s ease;
+    transition:.35s;
 
     box-shadow:
     0 0 10px rgba(229, 255, 58, 0.3);
@@ -52,6 +54,7 @@ nav{
 .nav-link:hover{
     background:#c9d65a;
     color:#111;
+    transform:translateY(-3px);
 
     box-shadow:
     0 0 16px rgba(216,225,58,.3),
@@ -63,7 +66,7 @@ nav{
 .hero{
     width:92%;
     margin:auto;
-
+    margin-top: 50px;
     min-height:85vh;
 
     display:flex;
@@ -146,8 +149,8 @@ nav{
 
 .cv-btn{
 
-    width:300px;
-    height:80px;
+    width:250px;
+    height:57px;
     position:relative;
 
     border:none;
@@ -173,8 +176,11 @@ nav{
     0 0 16px rgba(216,225,95,.4);
 
     transition:.3s;
-}
 
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
 .btn-text{
     position:absolute;
     left:calc(50% - 25px);
@@ -201,8 +207,8 @@ nav{
     right:0;
     top:0;
 
-    width:80px;
-    height:80px;
+    width:55px;
+    height:55px;
 
     background:white;
     border-radius:50%;
@@ -217,7 +223,7 @@ nav{
 /* SOCIAL */
 
 .social{
-    margin-top:45px;
+    margin-top:30px;
 }
 
 .social-heading{
@@ -315,6 +321,7 @@ nav{
 
 .right{
     position:relative;
+    transform: translateY(-50px);
 }
 
 .image-box{
