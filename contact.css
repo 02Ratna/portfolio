@@ -799,3 +799,62 @@ footer h4{
     }
 
 }
+/*==============================
+   Success / Error Popup
+==============================*/
+
+.popup-message{
+
+    position:fixed;
+
+    top:30px;
+
+    right:30px;
+
+    background:#1f1f1f;
+
+    color:#fff;
+
+    padding:18px 25px;
+
+    border-left:5px solid #d8e15f;
+
+    border-radius:12px;
+
+    box-shadow:0 0 20px rgba(216,225,95,.45);
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.4s;
+
+    z-index:9999;
+
+}
+
+.popup-message.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+
+.popup-message i{
+
+    color:#d8e15f;
+
+    font-size:22px;
+
+}
